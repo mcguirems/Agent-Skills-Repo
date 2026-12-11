@@ -15,7 +15,7 @@ The setup diagram is bundled as a PNG and SVG. The Mermaid source in `assets/` i
 
 Place the extracted folder at `~/.agents/skills/connect-smb/` for personal use or `.agents/skills/connect-smb/` in a repository. Invoke it with `$connect-smb`.
 
-[OpenAI’s skill installation reference](https://developers.openai.com/api/reference/cli)
+[OpenAI’s skill installation reference](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 ## Claude
 

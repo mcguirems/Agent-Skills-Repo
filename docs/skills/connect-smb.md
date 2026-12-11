@@ -23,12 +23,12 @@ Use Connect SMB to give an assistant read-only access to files on an SMB network
 
 ```mermaid
 ---
-title: Connect an SMB share to Claude
+title: Connect an SMB share to an AI assistant
 config:
   htmlLabels: false
 ---
 flowchart TD
-    accTitle: Connect an SMB share to Claude
+    accTitle: Connect an SMB share to an AI assistant
     accDescr: The simple setup grants read-only access to an existing mount. The hardened setup mounts as a dedicated read-only NAS account and offers scripted reconnect options.
 
     A["Identify the SMB share"] --> B{"Choose a setup"}
@@ -46,20 +46,20 @@ flowchart TD
 
     H6 --> HW["Create working and script folders"]
     HW --> HK["Create the personal skill and reconnect script"]
-    HK --> U1["Reconnect manually"]
-    HK --> U2["Reconnect at login"]
-    HK --> U3["Let the agent reconnect"]
+    HK --> U["Reconnect manually, at login, or by the agent"]
 
     classDef neutral fill:#F4F4F2,stroke:#878787,color:#2C2C2C
     classDef nas fill:#E1F5EE,stroke:#0F6E56,color:#085041
     classDef app fill:#EEEDFE,stroke:#534AB7,color:#3C3489
 
-    class A,B,SM,U1,U2,U3 neutral
+    class A,B,SM,U neutral
     class H1,H2,H3,H4,H5 nas
     class S1,H6,SW,SK,HW,HK app
 ```
 
-[Download the Mermaid source](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.mmd)
+Green steps happen on the NAS or in a terminal. Purple steps happen in the AI app.
+
+[Open the full-size flowchart](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.png) · [Download the Mermaid source](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.mmd)
 
 ## When to skip it
 

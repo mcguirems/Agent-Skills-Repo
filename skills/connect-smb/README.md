@@ -4,7 +4,9 @@ Connect an SMB or NAS network share to your AI assistant with read-only access a
 
 The skill coaches you step by step. It explains each step, gives you the exact command with your own values filled in, and tells you what you should see. You don't need to know Terminal.
 
-![Connect an SMB share to Claude](assets/connect-smb-flow.png)
+![Connect an SMB share to an AI assistant](assets/connect-smb-flow.png)
+
+Green steps happen on the NAS or in a terminal. Purple steps happen in the AI app.
 
 ## What you'll need
 - An SMB share you’re authorized to access, plus NAS or file server administration for the hardened setup
@@ -20,11 +22,11 @@ The skill coaches you step by step. It explains each step, gives you the exact c
 | Extras | | An AI email address for alerts and auditing; a unique AI-User password |
 
 It also includes:
-- A **working folder** (`Claude-Work`) for copies and outputs
+- A **working folder** (`AI-Work`) for copies and outputs
 - A **security review**: cloud copies, sensitive folders, credentials, cleanup
 
 ## What you get at the end
-1. **A reconnect script for the hardened setup**, `~/AI-Connect/connect-<drive>.sh` (or `.ps1` on Windows). It brings the share back after a restart and checks whether a write attempt succeeds on a fresh mount. Confirm read-only permissions on the NAS itself. The script works independently of the assistant.
+1. **A reconnect script for the hardened setup**, `~/AI-Connect/connect-<drive>.sh` (or `.ps1` on Windows). It brings the share back after a restart. Every time it runs, it checks that the right share is mounted as AI-User and that writing is refused, and stops with a warning if not. Confirm read-only permissions on the NAS itself. The script works independently of the assistant.
 2. **A personal skill**, `/connect-<drive>`, with your paths, server, rules and reconnect method, so future chats connect in one step. It's plain Markdown, so you can reuse it in other tools that support skills.
 
 ## Three ways to use it
