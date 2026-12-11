@@ -19,6 +19,10 @@ Use Connect SMB to give an assistant read-only access to files on an SMB network
 - **Simple setup** uses an existing mount with an app-enforced read-only folder grant.
 - **Hardened setup** uses a separate mount with a dedicated read-only NAS account. It includes a reconnect script and can generate a personal skill for the share.
 
+## Setup flow
+
+![Connect SMB flowchart showing the simple and hardened setup paths, followed by working folder setup and reconnect options](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.png)
+
 ## When to skip it
 
 Skip this skill when the assistant needs to edit files in place, the server uses a different file-sharing protocol, or the assistant cannot reach the mounted path under the required permissions.
