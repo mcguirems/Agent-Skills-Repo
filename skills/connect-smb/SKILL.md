@@ -41,7 +41,7 @@ The named device tools in this guide are Claude examples. Map them to equivalent
 If there is no tool for proposing a new skill, present the completed `SKILL.md` to the user for manual installation. Use the templates and diagram bundled with this skill. Replace the variables in templates when generating the user's files and leave example values out of the generated files.
 
 ## Step 0: Show the flow
-Start by showing the user the diagram so they can see the whole journey: send `assets/connect-smb-flow.png` from this skill's folder with SendUserFile (or show it inline). If the file isn't available, summarize the flow in a short numbered list instead. Then say which path you'll recommend once you know a bit more (Step 1).
+Show the user the setup flow before gathering details. Use `assets/connect-smb-flow.png` if the app can show an image, or render `assets/connect-smb-flow.mmd` if it supports Mermaid. Otherwise, summarize the two paths in a short numbered list. Recommend a path after gathering the details in Step 1.
 
 ## Step 1: Gather what you need
 Ask only for what you can't find yourself:
@@ -126,7 +126,7 @@ Explain each part (`//AI-User@server/Share` = sign in as AI-User to that share o
 Suggest a DHCP reservation for the NAS in their router so its IP never changes. This matters most if the mount uses the IP.
 
 ## Step 5: Working folder and scripts folder
-**Why:** Claude needs somewhere it *can* write, for copies and outputs, without getting access to the user's whole Documents folder. So the user creates two folders and Claude asks for just those:
+**Why:** Claude needs somewhere it *can* write, for copies and outputs, without getting access to the user's whole Documents folder. Create the working folder for both setups and the script folder for the hardened setup:
 - `Claude-Work`: `source/` holds unchanged copies from the share, `working/` holds drafts and outputs.
 - `AI-Connect`: holds the reconnect script from Step 7. It sits outside Documents on purpose: macOS blocks login and startup tools from running scripts kept in Documents without extra permission.
 
@@ -134,7 +134,7 @@ Commands:
 - **macOS/Linux:** `mkdir -p ~/Documents/Claude-Work/source ~/Documents/Claude-Work/working ~/AI-Connect`
 - **Windows:** `mkdir "$HOME\Documents\Claude-Work\source", "$HOME\Documents\Claude-Work\working", "$HOME\AI-Connect"`
 
-Then request read-write access to both `Claude-Work` and `AI-Connect` in one request.
+For the simple setup, omit `AI-Connect` from the command and grant read-write access only to `Claude-Work`. For the hardened setup, request read-write access to the two new folders.
 
 ## Step 6: Security review
 Go through these with the user and note each decision:
@@ -178,7 +178,7 @@ Explain all three, let the user choose, and set up the ones they want.
 
 **Option 1: Connect by hand, in any chat (no extra setup).**
 - In any new chat, type `/connect-<drive>`, or just mention the share. Claude connects the folders and checks the mount.
-- If the mount dropped after a restart, Claude asks the user to run the script (it asks for the password) and waits.
+- If the mount dropped after a restart, Claude asks the user to reconnect through their usual file browser in the simple setup or run the reconnect script in the hardened setup, then waits.
 - Best for: occasional use, or anyone who doesn't want a password saved anywhere.
 
 **Option 2: Connect automatically at login or when the AI tool starts.**

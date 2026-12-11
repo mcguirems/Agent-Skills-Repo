@@ -9,6 +9,8 @@
 
 The simple setup requires an app that enforces a read-only folder grant. The hardened setup requires a dedicated read-only account on the SMB server and a way for the agent to access the mounted share. Both use a separate working folder. The templates are filled in during setup, so you can install the skill before creating a NAS account or choosing a mount point.
 
+The setup diagram is bundled as a PNG and SVG. The Mermaid source in `assets/` is available for editing or rendering in apps that support it.
+
 ## Codex
 
 Place the extracted folder at `~/.agents/skills/connect-smb/` for personal use or `.agents/skills/connect-smb/` in a repository. Invoke it with `$connect-smb`.

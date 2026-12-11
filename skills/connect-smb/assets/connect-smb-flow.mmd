@@ -1,0 +1,35 @@
+---
+title: Connect an SMB share to Claude
+config:
+  htmlLabels: false
+---
+flowchart TD
+    accTitle: Connect an SMB share to Claude
+    accDescr: The simple setup grants read-only access to an existing mount. The hardened setup mounts as a dedicated read-only NAS account and offers scripted reconnect options.
+
+    A["Identify the SMB share"] --> B{"Choose a setup"}
+    B -- Simple --> S1["Grant read-only access to the existing mount"]
+    B -- Hardened --> H1["Set up an email address for NAS alerts"]
+    H1 --> H2["Create a dedicated read-only NAS account"]
+    H2 --> H3["Prepare a mount folder or drive letter"]
+    H3 --> H4["Mount as the dedicated account"]
+    H4 --> H5["Verify that writes are blocked"]
+    H5 --> H6["Grant read-only access in the app"]
+
+    S1 --> SW["Create a working folder for copies"]
+    SW --> SK["Create a personal connection skill"]
+    SK --> SM["Reconnect manually as needed"]
+
+    H6 --> HW["Create working and script folders"]
+    HW --> HK["Create the personal skill and reconnect script"]
+    HK --> U1["Reconnect manually"]
+    HK --> U2["Reconnect at login"]
+    HK --> U3["Let the agent reconnect"]
+
+    classDef neutral fill:#F4F4F2,stroke:#878787,color:#2C2C2C
+    classDef nas fill:#E1F5EE,stroke:#0F6E56,color:#085041
+    classDef app fill:#EEEDFE,stroke:#534AB7,color:#3C3489
+
+    class A,B,SM,U1,U2,U3 neutral
+    class H1,H2,H3,H4,H5 nas
+    class S1,H6,SW,SK,HW,HK app

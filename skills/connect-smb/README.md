@@ -30,7 +30,7 @@ It also includes:
 ## Three ways to use it
 | | How | Setup | Good for |
 |---|---|---|---|
-| **1. By hand** | Type `/connect-<drive>` in any chat. If the share dropped, you run the script and type the password. | None | Occasional use; no saved password anywhere |
+| **1. By hand** | Type `/connect-<drive>` in any chat. Reconnect through your usual file browser in the simple setup, or run the script and enter the password in the hardened setup. | None | Occasional use |
 | **2. At login or startup** | The script runs automatically using a password saved in your system's secure store (macOS Keychain, Windows Credential Manager, a Linux credentials file). | Save the password once, then add a login item (macOS LaunchAgent, Windows scheduled task), or your AI tool's startup hook if it has one | Daily use |
 | **3. Agent reconnects** | When the agent finds the share has dropped, it runs the script itself, then carries on. It falls back to asking you if it can't. | Option 2's saved password, plus an agent that can run commands | Long or scheduled agent work |
 
@@ -52,7 +52,7 @@ See [Install this skill](Install-this-skill.md) for the ZIP and local installati
 |---|---|
 | `SKILL.md` | The skill: the step-by-step instructions the assistant follows |
 | `Install-this-skill.md` | Installation and setup prerequisites |
-| `assets/connect-smb-flow.png` / `.svg` | The flow diagram |
+| `assets/connect-smb-flow.png` / `.svg` / `.mmd` | Setup diagram in PNG and SVG, plus editable Mermaid source |
 | `templates/connect-drive.sh` | Reconnect script for macOS/Linux (supports `--saved`) |
 | `templates/connect-drive.ps1` | Reconnect script for Windows (supports `-Saved`) |
 | `templates/connect-drive.launchagent.plist` | macOS login item that runs the script at login |
