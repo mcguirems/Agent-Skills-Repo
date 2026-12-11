@@ -7,7 +7,7 @@
 
 ## Discover and install
 
-Each skill page links to its source folder, ZIP, canonical `SKILL.md`, and `Install-this-skill.md`. Check its audience and requirements before installing. [Skill catalogue](docs/skills/index.md) · [Agent index](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/llms.txt) · [Machine-readable index](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json)
+Each skill page links to its source folder, ZIP, canonical `SKILL.md`, and `Install-this-skill.md`. Check its audience and requirements before installing. [Skill catalogue](docs/skills/index.md) · [Agent index](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/llms.txt) ([GitHub copy](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/llms.txt)) · [Machine-readable index](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json) ([GitHub copy](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/skills.json))
 
 - **Codex:** Follow the skill's `Install-this-skill.md`. Keep the full extracted folder in `~/.agents/skills/` or the project's `.agents/skills/`.
 - **Claude:** Follow the same per-skill guide. Upload the ZIP in a Claude client that supports custom skills, or use the configured skills directory in a local file-based environment. Match the skill's runtime requirements to the client.

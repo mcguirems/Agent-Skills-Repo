@@ -4,7 +4,7 @@ description: "Package skills for the Agent Skills Repo, including Flowershow doc
 skill: skill-repo-publisher
 version: 1.1.0
 updated: 2026-12-11
-audience: general
+audience: personal
 works_with: [codex, claude]
 requires: [agent-skills-repo, local-filesystem]
 status: active

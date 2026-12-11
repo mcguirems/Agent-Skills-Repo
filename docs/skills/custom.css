@@ -414,19 +414,6 @@ a:hover {
   opacity: 0.72;
 }
 
-.page-body:has(a[href$="/connect-smb-flow.mmd"]) svg[aria-roledescription^="flowchart"] {
-  width: 50% !important;
-  max-width: 284px !important;
-  height: auto;
-}
-
-@media (min-width: 80rem) {
-  .page-body:has(a[href$="/connect-smb-flow.mmd"]) svg[aria-roledescription^="flowchart"] {
-    width: 65% !important;
-    max-width: none !important;
-  }
-}
-
 @media (max-width: 900px) {
   .layout-inner {
     display: block !important;

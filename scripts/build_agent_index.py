@@ -141,6 +141,8 @@ def render_llms(skills):
         sections.append(f"## {heading}\n\n" + "\n".join(entries))
     sections.append(
         f"## Optional\n\n- [skills.json]({SITE}/skills.json): Machine-readable index of all skills"
+        f"\n- [GitHub copy of llms.txt]({RAW}/docs/skills/llms.txt): Plain-text fallback for the agent index"
+        f"\n- [GitHub copy of skills.json]({RAW}/docs/skills/skills.json): JSON fallback for the machine-readable index"
         f"\n- [Repository]({REPOSITORY})"
     )
     return "\n\n".join(sections) + "\n"

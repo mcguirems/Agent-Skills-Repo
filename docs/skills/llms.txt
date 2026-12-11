@@ -6,7 +6,6 @@
 
 - [Blog Extraction](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/blog-extraction): Turn an article or uploaded document into a clean full-text extraction and a concise coaching or reference summary. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blog-extraction/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blog-extraction/blog-extraction.zip
 - [Connect SMB](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/connect-smb): Set up read-only access to an SMB or NAS share and work on copies in a separate folder. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/connect-smb.zip
-- [Skill Repo Publisher](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skill-repo-publisher): Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/skill-repo-publisher.zip
 - [Skills Website Publisher](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills-website-publisher): Build and publish a standalone Netlify documentation site for an existing agent skill. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/skills-website-publisher.zip
 
 ## MyVeloFit skills
@@ -22,9 +21,12 @@
 ## Personal skills
 
 - [Google Docs Global Styles](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/google-docs-global-styles): Apply Mike McGuire’s live Global Styles template to new Google Docs. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/google-docs-global-styles.zip
+- [Skill Repo Publisher](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skill-repo-publisher): Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/skill-repo-publisher.zip
 - [Weekly Activity Summary](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/weekly-activity-summary): Compile Mike McGuire’s weekly MyVeloFit standup notes and Asana project status updates. — SKILL.md: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/weekly-activity-summary/SKILL.md · ZIP: https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/weekly-activity-summary/weekly-activity-summary.zip
 
 ## Optional
 
 - [skills.json](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json): Machine-readable index of all skills
+- [GitHub copy of llms.txt](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/llms.txt): Plain-text fallback for the agent index
+- [GitHub copy of skills.json](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/skills.json): JSON fallback for the machine-readable index
 - [Repository](https://github.com/mcguirems/Agent-Skills-Repo)

@@ -8,13 +8,12 @@ showToc: false
 
 Browse installable skills, source files, and setup instructions. Each skill page lists its audience and any required access.
 
-**For AI agents** · [llms.txt](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/llms.txt) · [skills.json](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json) · [AGENTS.md](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/AGENTS.md)
+**For AI agents** · [llms.txt](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/llms.txt) ([GitHub copy](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/llms.txt)) · [skills.json](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json) ([GitHub copy](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/docs/skills/skills.json)) · [AGENTS.md](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/AGENTS.md)
 
 ## General
 
 - [Blog Extraction](blog-extraction.md) — Turn an article or uploaded document into a clean full-text extraction and a concise coaching or reference summary.
 - [Connect SMB](connect-smb.md) — Set up read-only access to an SMB or NAS share and work on copies in a separate folder.
-- [Skill Repo Publisher](skill-repo-publisher.md) — Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.
 - [Skills Website Publisher](skills-website-publisher.md) — Build and publish a standalone Netlify documentation site for an existing agent skill.
 
 ## MyVeloFit
@@ -30,4 +29,5 @@ Browse installable skills, source files, and setup instructions. Each skill page
 ## Personal
 
 - [Google Docs Global Styles](google-docs-global-styles.md) — Apply Mike McGuire’s live Global Styles template to new Google Docs.
+- [Skill Repo Publisher](skill-repo-publisher.md) — Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.
 - [Weekly Activity Summary](weekly-activity-summary.md) — Compile Mike McGuire’s weekly MyVeloFit standup notes and Asana project status updates.

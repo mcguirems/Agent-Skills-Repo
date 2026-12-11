@@ -40,27 +40,6 @@
       "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/connect-smb/Install-this-skill.md"
     },
     {
-      "name": "skill-repo-publisher",
-      "title": "Skill Repo Publisher",
-      "description": "Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.",
-      "version": "1.1.0",
-      "updated": "2026-12-11",
-      "audience": "general",
-      "works_with": [
-        "codex",
-        "claude"
-      ],
-      "requires": [
-        "agent-skills-repo",
-        "local-filesystem"
-      ],
-      "status": "active",
-      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skill-repo-publisher",
-      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/SKILL.md",
-      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/skill-repo-publisher.zip",
-      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/skill-repo-publisher/Install-this-skill.md"
-    },
-    {
       "name": "skills-website-publisher",
       "title": "Skills Website Publisher",
       "description": "Build and publish a standalone Netlify documentation site for an existing agent skill.",
@@ -236,6 +215,27 @@
       "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/SKILL.md",
       "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/google-docs-global-styles.zip",
       "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/google-docs-global-styles/Install-this-skill.md"
+    },
+    {
+      "name": "skill-repo-publisher",
+      "title": "Skill Repo Publisher",
+      "description": "Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.",
+      "version": "1.1.0",
+      "updated": "2026-12-11",
+      "audience": "personal",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "agent-skills-repo",
+        "local-filesystem"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skill-repo-publisher",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/skill-repo-publisher.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/skill-repo-publisher/Install-this-skill.md"
     },
     {
       "name": "weekly-activity-summary",
