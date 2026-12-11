@@ -59,7 +59,7 @@ flowchart TD
     class S1,H6,SW,SK,HW,HK app
 ```
 
-[Open the full-size flowchart](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.png) · [Download the Mermaid source](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.mmd)
+[Download the Mermaid source](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.mmd)
 
 ## When to skip it
 
