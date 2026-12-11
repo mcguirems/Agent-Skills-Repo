@@ -414,16 +414,16 @@ a:hover {
   opacity: 0.72;
 }
 
-@media (min-width: 80rem) {
-  /* Reserve room for the larger chart while keeping the text column at 66ch. */
-  .layout-inner:has(a[href$="/connect-smb-flow.mmd"]) {
-    grid-template-columns: 30ch minmax(0, 85.8ch) minmax(18ch, 22ch) !important;
-  }
+.page-body:has(a[href$="/connect-smb-flow.mmd"]) svg[aria-roledescription^="flowchart"] {
+  width: 50% !important;
+  max-width: 284px !important;
+  height: auto;
+}
 
+@media (min-width: 80rem) {
   .page-body:has(a[href$="/connect-smb-flow.mmd"]) svg[aria-roledescription^="flowchart"] {
-    width: 130% !important;
+    width: 65% !important;
     max-width: none !important;
-    height: auto;
   }
 }
 
