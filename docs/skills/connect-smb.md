@@ -1,16 +1,26 @@
 ---
 title: Connect SMB
-description: Set up read-only access to an SMB or NAS share and work on copies in a separate folder.
+description: "Set up read-only access to an SMB or NAS share and work on copies in a separate folder."
+skill: connect-smb
+version: 1.1.0
+updated: 2026-12-11
+audience: general
+works_with: [codex, claude]
+requires: []
 status: active
 ---
 
 # Connect SMB
 
-SOURCE:
+## Source
 
 - [Download the installable ZIP](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/connect-smb.zip)
 - [View the skill folder on GitHub](https://github.com/mcguirems/Agent-Skills-Repo/tree/main/skills/connect-smb)
 - [Read the raw SKILL.md](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/SKILL.md)
+
+## Purpose
+
+Connect SMB gives an AI assistant read-only access to an SMB share while keeping copies and outputs in a separate working folder.
 
 ## When to use it
 
@@ -18,6 +28,10 @@ Use Connect SMB to give an assistant read-only access to files on an SMB network
 
 - **Simple setup** uses an existing mount with an app-enforced read-only folder grant.
 - **Hardened setup** uses a separate mount with a dedicated read-only NAS account. It includes a reconnect script and can generate a personal skill for the share.
+
+## When not to use it
+
+Skip this skill when the assistant needs to edit files in place, the server uses a different file-sharing protocol, or the assistant cannot reach the mounted path under the required permissions.
 
 ## Setup flow
 
@@ -61,10 +75,6 @@ Green steps happen on the NAS or in a terminal. Purple steps happen in the AI ap
 
 [Open the full-size flowchart](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.png) · [Download the Mermaid source](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/assets/connect-smb-flow.mmd)
 
-## When to skip it
-
-Skip this skill when the assistant needs to edit files in place, the server uses a different file-sharing protocol, or the assistant cannot reach the mounted path under the required permissions.
-
 ## Included files
 
 - `SKILL.md`, `README.md`, and `Install-this-skill.md`
@@ -73,4 +83,21 @@ Skip this skill when the assistant needs to edit files in place, the server uses
 - macOS LaunchAgent template
 - Personal share skill template
 
-Extract the ZIP and keep the complete `connect-smb/` folder together when installing it. [Installation instructions](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/connect-smb/Install-this-skill.md)
+Extract the ZIP and keep the complete `connect-smb/` folder together when installing it.
+
+## Requirements
+
+None for connectors. You need an SMB share and an assistant with local folder access. The simple setup requires an enforced read-only folder grant. The hardened setup requires a dedicated read-only NAS account.
+
+## Install
+
+[Installation instructions](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/connect-smb/Install-this-skill.md)
+
+## Example requests
+
+- “Help me connect my NAS share with read-only access.”
+- “Set up a dedicated read-only NAS account and a reconnect script for this share.”
+
+## Changes
+
+- 2026-12-11 · 1.1.0 — Verify the mounted share on every reconnect and use an agent-neutral setup diagram.

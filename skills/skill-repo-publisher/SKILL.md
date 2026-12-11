@@ -57,8 +57,8 @@ Follow this order:
    - `Install-this-skill.md`
    - `references/` and other required support files
 11. Build `<slug>.zip` inside the skill folder.
-12. Create or update `docs/skills/<slug>.md`, including `description: "Last updated: Month D, YYYY"` in its YAML frontmatter. Flowershow renders this directly below the page title and above the header divider. Use the date of the material skill or public-page revision being published; do not replace older dates during unrelated batch or formatting work.
-13. Add the skill to `docs/skills/index.md`.
+12. Create or update `docs/skills/<slug>.md` using the public page standard below.
+13. Update the appropriate audience group in `docs/skills/index.md`. Run `python3 scripts/build_agent_index.py`, then `python3 scripts/build_agent_index.py --check` from the repository root. Include both generated index files in the review.
 14. Show the changed files and summarize what was prepared.
 15. Ask one final question in this exact format:
    - `Packaging is complete. What should I do next?`
@@ -91,24 +91,16 @@ If any of those exist, fix them in the repo copy before publishing.
 
 ## Public Page Standard
 
-Every published skill page must include a visible `SOURCE:` block near the top with:
+Every published skill page must include a `## Source` section near the top with:
 - a direct `.zip` download link
 - a GitHub folder link
 - a direct raw `SKILL.md` link
 
-In the page's YAML frontmatter, include a description in this exact format:
+Set the page's `title`, one-line `description`, matching `skill` slug, `version`, `updated`, `audience`, `works_with`, `requires`, and `status`. Use `general`, `myvelofit`, or `personal` for the audience. Use inline lists for `works_with` and `requires`, with `requires: []` when there are no dependencies to list. Ask if the audience is unclear.
 
-`description: "Last updated: Month D, YYYY"`
+Start a new skill at `1.0.0`. For an update, bump its semantic version and set `updated` to the release date in `YYYY-MM-DD` format. Keep this release metadata in the public page.
 
-Flowershow renders the description directly below the visible page title and above the page-header divider. Do not add a duplicate last-updated line to the Markdown body.
-
-For a new skill, use its publication date. For an updated skill, use the date of the material package or public-page revision being published. Do not change the date for unrelated formatting or batch-maintenance edits.
-
-The page should also describe:
-- what the skill does
-- when to use it
-- when not to use it
-- what files are included
+After Source, include Purpose, When to use it, When not to use it, Requirements, Install, Example requests, and Changes. Put any skill-specific sections before Requirements. Link to `Install-this-skill.md` in Install. Add one dated line per version to Changes, newest first.
 
 ## Zip Standard
 
@@ -126,6 +118,7 @@ Git actions apply only to:
 - `skills/<slug>/`
 - `docs/skills/<slug>.md`
 - `docs/skills/index.md`
+- `docs/skills/llms.txt` and `docs/skills/skills.json`
 - other repo-managed publishing files that this repo owns
 
 Git publish is an explicit final branch, not an implicit default.
@@ -135,8 +128,9 @@ Git publish is an explicit final branch, not an implicit default.
 The task is complete only when:
 - the canonical repo copy is self-contained
 - the zip artifact is rebuilt
-- the public page includes the visible last-updated date, download link, and source links
+- the public page includes the release metadata, change history, download link, and source links
 - the landing page lists the skill
+- both generated agent indexes pass the freshness check
 - the user has either:
   - chosen to stop with the repo changes prepared, or
   - chosen publish and the commit/push flow has completed

@@ -57,6 +57,15 @@ Build into a `dist/` directory. Verify:
 6. Page titles, descriptions, headings, and link labels match the target skill.
 7. No credential, environment file, private data, dependency directory, or build cache is included.
 
+### Agent Skills Repo releases
+
+When adding or updating a skill in the Agent Skills Repo, also apply the repo's release checklist:
+
+1. Fill in the matching `docs/skills/<slug>.md` front matter with `title`, a one-line `description`, the matching `skill` slug, `version`, `updated`, `audience`, `works_with`, `requires`, and `status`. Use `general`, `myvelofit`, or `personal` for the audience and ask if it is unclear.
+2. Start new skills at `1.0.0`. For a revision, bump the semantic version and set `updated` to the release date. Add one dated line at the top of `## Changes`.
+3. Rebuild the repo skill ZIP with one top-level skill folder and verify its install files. Update the audience group in `docs/skills/index.md`.
+4. From the repo root, run `python3 scripts/build_agent_index.py` and `python3 scripts/build_agent_index.py --check`. Include both generated indexes in the review.
+
 ## Netlify publication
 
 Publish the verified `dist/` directory to Netlify using the user's connected or authenticated Netlify account. If the user identifies an existing Netlify site, deploy to that site. Otherwise create a new site with an available, readable name based on the skill.

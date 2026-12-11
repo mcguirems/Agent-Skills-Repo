@@ -1,12 +1,19 @@
 ---
 title: Skills Website Publisher
-description: "Last updated: September 21, 2026"
+description: "Build and publish a standalone Netlify documentation site for an existing agent skill."
+skill: skills-website-publisher
+version: 1.1.0
+updated: 2026-12-11
+audience: general
+works_with: [codex]
+requires: [netlify, local-filesystem]
 status: active
 ---
 
 # Skills Website Publisher
 
-SOURCE:
+## Source
+
 - [Download the installable `.zip`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/skills-website-publisher.zip)
 - [Download the skill source on GitHub](https://github.com/mcguirems/Agent-Skills-Repo/tree/main/skills/skills-website-publisher)
 - [Direct `SKILL.md`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/SKILL.md)
@@ -17,7 +24,7 @@ SOURCE:
 
 The generated site explains what the target skill does, gives readers a compact Quick Start invocation, documents how to use it and how it was created, identifies what humans still need to review, and provides a reusable skill download.
 
-## When To Use
+## When to use it
 
 Use this skill when you need to:
 
@@ -27,7 +34,7 @@ Use this skill when you need to:
 - document the creation process as a readable case study
 - include a validated downloadable skill archive
 
-## When Not To Use
+## When not to use it
 
 Do not use this skill to create the underlying operational skill. The target skill should already be complete, tested, and safe to distribute.
 
@@ -61,8 +68,21 @@ It then publishes the verified `dist/` directory to Netlify and reports the prod
 - `assets/site-template/styles.css`
 - `references/site-spec.md`
 
-## Example Request
+## Requirements
+
+Access to the completed source skill and permission to distribute it. Publication requires an authenticated Netlify account.
+
+## Install
+
+[Installation instructions](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/skills-website-publisher/Install-this-skill.md)
+
+## Example requests
 
 ```text
 $skills-website-publisher /path/to/my-finished-skill
 ```
+
+## Changes
+
+- 2026-12-11 · 1.1.0 — Add release metadata, change history, ZIP rebuild, and agent index steps.
+- 2026-09-21 · 1.0.0 — Baseline published workflow.

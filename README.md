@@ -1,20 +1,7 @@
-# Skills Repository
+# Juarez Agent Skills Repo
 
-This repository is the canonical Git-backed archive for shareable Codex skills and their human-facing documentation.
+Installable skills for Codex and other compatible agents. Each skill has a canonical `SKILL.md`, a public documentation page, and installation notes.
 
-## Canonical Rules
-
-- `skills/*/SKILL.md` is canonical for runtime skill behavior.
-- `docs/` contains human-facing documentation for browsing and publishing.
-- `references/` folders contain supporting source material and examples.
-
-## Current Skills
-
-- `asana-small-task-writer`
-
-## Structure
-
-```text
-skills/
-docs/
-```
+- [Browse the skill catalogue](docs/skills/index.md) or [open the Flowershow site](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/).
+- [Read the machine-readable index](docs/skills/skills.json) or [open the published JSON](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json).
+- [Read the repository and publishing instructions](AGENTS.md).

@@ -8,11 +8,6 @@ showToc: false
 
 This site publishes the human-facing documentation for the skills in this repository.
 
-## Sections
-
-- [Skills](skills/)
-- [System](system/)
-
-## Current Skills
-
-- [Asana Small Task Writer](skills/asana-small-task-writer.md)
+- [Browse all skills by audience](skills/index.md)
+- [Machine-readable skill index](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json)
+- [Publishing and system documentation](system/)

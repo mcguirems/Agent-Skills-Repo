@@ -1,25 +1,33 @@
 ---
 title: AGENT SKILLS REPO
-description: Human-facing documentation for installable agent skills.
+description: Browse installable agent skills by audience.
 showToc: false
 ---
 
 # AGENT SKILLS REPO
 
-These are small, focused skill packages for Codex. Each one turns a specific task into a reusable workflow, and the same structure can usually be adapted to other agents with minimal changes. The source is public and available to download from GitHub.
+Browse installable skills, source files, and setup instructions. Each skill page lists its audience and any required access.
 
-## Available Skills
+**For AI agents** · [llms.txt](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/llms.txt) · [skills.json](https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills.json) · [AGENTS.md](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/AGENTS.md)
 
-- [Asana Small Task Writer](asana-small-task-writer.md)
-- [Blog Extraction](blog-extraction.md)
-- [Connect SMB](connect-smb.md)
-- [Google Docs Global Styles](google-docs-global-styles.md)
-- [MVF Project Registry](mvf-project-registry.md)
-- [MyVeloFit Project Brief Creator](mvf-project-brief-creator.md)
-- [MyVeloFit Working Backwards Brief](mvf-working-backwards-brief.md)
-- [Asana New Bug Logger](asana-new-bug-logger.md)
-- [Skill Repo Publisher](skill-repo-publisher.md)
-- [Skills Website Publisher](skills-website-publisher.md)
-- [Weekly Activity Summary](weekly-activity-summary.md)
-- [MVF SVG Icon Converter](svg-icon-converter.md)
-- [Blazer Query Generator](blazer-query-generator.md)
+## General
+
+- [Blog Extraction](blog-extraction.md) — Turn an article or uploaded document into a clean full-text extraction and a concise coaching or reference summary.
+- [Connect SMB](connect-smb.md) — Set up read-only access to an SMB or NAS share and work on copies in a separate folder.
+- [Skill Repo Publisher](skill-repo-publisher.md) — Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.
+- [Skills Website Publisher](skills-website-publisher.md) — Build and publish a standalone Netlify documentation site for an existing agent skill.
+
+## MyVeloFit
+
+- [Asana New Bug Logger](asana-new-bug-logger.md) — Turn MyVeloFit Slack bug reports into standardized, untriaged Asana tasks.
+- [Asana Small Task Writer](asana-small-task-writer.md) — Turn a scoped product or UX change into one implementation-ready Asana task.
+- [Blazer Query Generator](blazer-query-generator.md) — Draft MyVeloFit Blazer PostgreSQL queries using authorized, current schema context.
+- [MVF Project Registry](mvf-project-registry.md) — Reconcile MyVeloFit project records across local files, Google Drive, Miro, and the team Google Sheet.
+- [MVF SVG Icon Converter](svg-icon-converter.md) — Normalize an SVG and export its default and eight MyVeloFit brand-color variants.
+- [MyVeloFit Project Brief Creator](mvf-project-brief-creator.md) — Turn rough MyVeloFit project inputs into a seven-section project brief.
+- [MyVeloFit Working Backwards Brief](mvf-working-backwards-brief.md) — Convert a MyVeloFit project brief into a press release, customer FAQ, and internal FAQ.
+
+## Personal
+
+- [Google Docs Global Styles](google-docs-global-styles.md) — Apply Mike McGuire’s live Global Styles template to new Google Docs.
+- [Weekly Activity Summary](weekly-activity-summary.md) — Compile Mike McGuire’s weekly MyVeloFit standup notes and Asana project status updates.

@@ -1,12 +1,19 @@
 ---
 title: Asana New Bug Logger
-description: "Last updated: September 14, 2026"
+description: "Turn MyVeloFit Slack bug reports into standardized, untriaged Asana tasks."
+skill: asana-new-bug-logger
+version: 1.0.0
+updated: 2026-09-14
+audience: myvelofit
+works_with: [codex, claude]
+requires: [slack, asana]
 status: active
 ---
 
 # Asana New Bug Logger
 
-SOURCE:
+## Source
+
 - [Download the installable `.zip`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-new-bug-logger/asana-new-bug-logger.zip)
 - [Download the skill source on GitHub](https://github.com/mcguirems/Agent-Skills-Repo/tree/main/skills/asana-new-bug-logger)
 - [Direct `SKILL.md`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-new-bug-logger/SKILL.md)
@@ -15,7 +22,7 @@ SOURCE:
 
 `asana-new-bug-logger` finds or converts MyVeloFit Slack reports into standardized untriaged bug intake tasks in Asana project 021.
 
-## When To Use
+## When to use it
 
 Use this skill when the user invokes `$asana-new-bug-logger`, provides a Slack message or thread link to log, or asks to find recent Slack discussions that could become bugs.
 
@@ -25,7 +32,7 @@ Good fits include:
 - checking possible duplicate bugs in project 021
 - creating an unassigned, undated intake task in `Incoming - New`
 
-## When Not To Use
+## When not to use it
 
 Do not use this skill for:
 - scoping the fix
@@ -59,16 +66,26 @@ It preserves the Slack permalink and records only facts supported by the Slack e
 - `references/team-instructions.md`
 - `references/how-to-use-this-skill.md`
 
-## Installation Notes
-
-The packaged `.zip` is the preferred download for moving this skill into another LLM or agent environment because it preserves the full folder structure in one file.
-
 ## Canonical Runtime Location
 
 - `skills/asana-new-bug-logger/SKILL.md`
 
-## Example Requests
+## Requirements
+
+Access to the MyVeloFit Slack reports and permission to create tasks in the MyVeloFit Asana bug intake project.
+
+## Install
+
+[Installation instructions](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/asana-new-bug-logger/Install-this-skill.md)
+
+The packaged `.zip` is the preferred download for moving this skill into another LLM or agent environment because it preserves the full folder structure in one file.
+
+## Example requests
 
 - `$asana-new-bug-logger [Slack link]`
 - `$asana-new-bug-logger`
 - “Create a bug from this Slack thread.”
+
+## Changes
+
+- 2026-09-14 · 1.0.0 — Baseline published skill.

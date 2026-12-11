@@ -1,12 +1,19 @@
 ---
 title: Google Docs Global Styles
-description: "Last updated: November 20, 2026"
+description: "Apply Mike McGuire’s live Global Styles template to new Google Docs."
+skill: google-docs-global-styles
+version: 1.0.0
+updated: 2026-11-20
+audience: personal
+works_with: [codex, claude]
+requires: [google-docs, google-drive]
 status: active
 ---
 
 # Google Docs Global Styles
 
-SOURCE:
+## Source
+
 - [Download the installable `.zip`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/google-docs-global-styles.zip)
 - [View the skill source on GitHub](https://github.com/mcguirems/Agent-Skills-Repo/tree/main/skills/google-docs-global-styles)
 - [Direct `SKILL.md`](https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/SKILL.md)
@@ -15,7 +22,7 @@ SOURCE:
 
 `google-docs-global-styles` applies Mike McGuire's live Global Styles template whenever an agent creates a new Google Doc. It reads the template before each creation so later template changes take effect automatically.
 
-## When To Use
+## When to use it
 
 Use this skill when creating:
 
@@ -25,7 +32,7 @@ Use this skill when creating:
 
 A document-specific formatting request overrides this default for that document.
 
-## When Not To Use
+## When not to use it
 
 Do not use this skill to:
 
@@ -38,10 +45,6 @@ Do not use this skill to:
 
 The skill reads the live template's named styles, page setup, paragraphs, and text runs. It resolves the effective appearance of labeled samples, then copies the template or explicitly applies those styles to a new document. It reads the result back and corrects representative style or page-setup mismatches before returning the document link.
 
-## Requirements
-
-The agent needs access to the live template and a Google Drive or Google Docs integration capable of reading formatting and creating or copying documents. The template is an intentional live runtime dependency; its style values are not cached in the package.
-
 ## Included Files
 
 - `SKILL.md`
@@ -51,16 +54,26 @@ The agent needs access to the live template and a Google Drive or Google Docs in
 - `agents/openai.yaml`
 - `assets/icon.svg`
 
-## Installation Notes
-
-The packaged `.zip` is the preferred way to move the skill to another file-based agent environment because it preserves the required folder structure.
-
 ## Canonical Runtime Location
 
 - `skills/google-docs-global-styles/SKILL.md`
 
-## Example Requests
+## Requirements
+
+The agent needs access to the live template and a Google Drive or Google Docs integration capable of reading formatting and creating or copying documents. The template is an intentional live runtime dependency; its style values are not cached in the package.
+
+## Install
+
+[Installation instructions](https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/google-docs-global-styles/Install-this-skill.md)
+
+The packaged `.zip` is the preferred way to move the skill to another file-based agent environment because it preserves the required folder structure.
+
+## Example requests
 
 - `$google-docs-global-styles Create a project update in Google Docs.`
 - `Turn this uploaded report into a Google Doc using my Global Styles template.`
 - `Use the live Global Styles template for the Google Doc produced by this task.`
+
+## Changes
+
+- 2026-11-20 · 1.0.0 — Baseline published skill.

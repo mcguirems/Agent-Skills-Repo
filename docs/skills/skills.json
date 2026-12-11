@@ -1,0 +1,264 @@
+{
+  "generated": "2026-12-11",
+  "site": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me",
+  "repository": "https://github.com/mcguirems/Agent-Skills-Repo",
+  "skills": [
+    {
+      "name": "blog-extraction",
+      "title": "Blog Extraction",
+      "description": "Turn an article or uploaded document into a clean full-text extraction and a concise coaching or reference summary.",
+      "version": "1.0.0",
+      "updated": "2026-07-28",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/blog-extraction",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blog-extraction/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blog-extraction/blog-extraction.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/blog-extraction/Install-this-skill.md"
+    },
+    {
+      "name": "connect-smb",
+      "title": "Connect SMB",
+      "description": "Set up read-only access to an SMB or NAS share and work on copies in a separate folder.",
+      "version": "1.1.0",
+      "updated": "2026-12-11",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/connect-smb",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/connect-smb/connect-smb.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/connect-smb/Install-this-skill.md"
+    },
+    {
+      "name": "skill-repo-publisher",
+      "title": "Skill Repo Publisher",
+      "description": "Package skills for the Agent Skills Repo, including Flowershow documentation and an installable ZIP.",
+      "version": "1.1.0",
+      "updated": "2026-12-11",
+      "audience": "general",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "agent-skills-repo",
+        "local-filesystem"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skill-repo-publisher",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skill-repo-publisher/skill-repo-publisher.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/skill-repo-publisher/Install-this-skill.md"
+    },
+    {
+      "name": "skills-website-publisher",
+      "title": "Skills Website Publisher",
+      "description": "Build and publish a standalone Netlify documentation site for an existing agent skill.",
+      "version": "1.1.0",
+      "updated": "2026-12-11",
+      "audience": "general",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "netlify",
+        "local-filesystem"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/skills-website-publisher",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/skills-website-publisher/skills-website-publisher.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/skills-website-publisher/Install-this-skill.md"
+    },
+    {
+      "name": "asana-new-bug-logger",
+      "title": "Asana New Bug Logger",
+      "description": "Turn MyVeloFit Slack bug reports into standardized, untriaged Asana tasks.",
+      "version": "1.0.0",
+      "updated": "2026-09-14",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "slack",
+        "asana"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/asana-new-bug-logger",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-new-bug-logger/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-new-bug-logger/asana-new-bug-logger.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/asana-new-bug-logger/Install-this-skill.md"
+    },
+    {
+      "name": "asana-small-task-writer",
+      "title": "Asana Small Task Writer",
+      "description": "Turn a scoped product or UX change into one implementation-ready Asana task.",
+      "version": "1.0.0",
+      "updated": "2026-06-04",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/asana-small-task-writer",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-small-task-writer/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/asana-small-task-writer/asana-small-task-writer.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/asana-small-task-writer/Install-this-skill.md"
+    },
+    {
+      "name": "blazer-query-generator",
+      "title": "Blazer Query Generator",
+      "description": "Draft MyVeloFit Blazer PostgreSQL queries using authorized, current schema context.",
+      "version": "1.0.0",
+      "updated": "2026-10-02",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "myvelofit-schema"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/blazer-query-generator",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blazer-query-generator/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/blazer-query-generator/blazer-query-generator.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/blazer-query-generator/Install-this-skill.md"
+    },
+    {
+      "name": "mvf-project-registry",
+      "title": "MVF Project Registry",
+      "description": "Reconcile MyVeloFit project records across local files, Google Drive, Miro, and the team Google Sheet.",
+      "version": "1.0.0",
+      "updated": "2026-07-09",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "google-drive",
+        "google-sheets",
+        "miro",
+        "project-registry-workspace"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/mvf-project-registry",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-project-registry/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-project-registry/mvf-project-registry.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/mvf-project-registry/Install-this-skill.md"
+    },
+    {
+      "name": "svg-icon-converter",
+      "title": "MVF SVG Icon Converter",
+      "description": "Normalize an SVG and export its default and eight MyVeloFit brand-color variants.",
+      "version": "1.0.0",
+      "updated": "2026-10-02",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "python-3"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/svg-icon-converter",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/svg-icon-converter/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/svg-icon-converter/svg-icon-converter.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/svg-icon-converter/Install-this-skill.md"
+    },
+    {
+      "name": "mvf-project-brief-creator",
+      "title": "MyVeloFit Project Brief Creator",
+      "description": "Turn rough MyVeloFit project inputs into a seven-section project brief.",
+      "version": "1.0.0",
+      "updated": "2026-06-04",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/mvf-project-brief-creator",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-project-brief-creator/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-project-brief-creator/mvf-project-brief-creator.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/mvf-project-brief-creator/Install-this-skill.md"
+    },
+    {
+      "name": "mvf-working-backwards-brief",
+      "title": "MyVeloFit Working Backwards Brief",
+      "description": "Convert a MyVeloFit project brief into a press release, customer FAQ, and internal FAQ.",
+      "version": "1.0.0",
+      "updated": "2026-06-04",
+      "audience": "myvelofit",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/mvf-working-backwards-brief",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-working-backwards-brief/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/mvf-working-backwards-brief/mvf-working-backwards-brief.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/mvf-working-backwards-brief/Install-this-skill.md"
+    },
+    {
+      "name": "google-docs-global-styles",
+      "title": "Google Docs Global Styles",
+      "description": "Apply Mike McGuire’s live Global Styles template to new Google Docs.",
+      "version": "1.0.0",
+      "updated": "2026-11-20",
+      "audience": "personal",
+      "works_with": [
+        "codex",
+        "claude"
+      ],
+      "requires": [
+        "google-docs",
+        "google-drive"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/google-docs-global-styles",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/google-docs-global-styles/google-docs-global-styles.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/google-docs-global-styles/Install-this-skill.md"
+    },
+    {
+      "name": "weekly-activity-summary",
+      "title": "Weekly Activity Summary",
+      "description": "Compile Mike McGuire’s weekly MyVeloFit standup notes and Asana project status updates.",
+      "version": "1.0.0",
+      "updated": "2026-10-05",
+      "audience": "personal",
+      "works_with": [
+        "codex"
+      ],
+      "requires": [
+        "asana",
+        "posthog",
+        "google-drive",
+        "slack",
+        "chatgpt-work"
+      ],
+      "status": "active",
+      "page": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me/weekly-activity-summary",
+      "skill_md": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/weekly-activity-summary/SKILL.md",
+      "zip": "https://raw.githubusercontent.com/mcguirems/Agent-Skills-Repo/main/skills/weekly-activity-summary/weekly-activity-summary.zip",
+      "install": "https://github.com/mcguirems/Agent-Skills-Repo/blob/main/skills/weekly-activity-summary/Install-this-skill.md"
+    }
+  ]
+}
