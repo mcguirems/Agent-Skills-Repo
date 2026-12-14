@@ -1,9 +1,9 @@
 ---
 title: MVF Project Registry
-description: "Reconcile MyVeloFit project records across local files, Google Drive, Miro, and the team Google Sheet."
+description: "Reconcile MyVeloFit project records from local folders, Google Drive, and Miro, then update the existing Google Sheet after review."
 skill: mvf-project-registry
-version: 1.0.0
-updated: 2026-07-09
+version: 1.1.0
+updated: 2026-12-14
 audience: myvelofit
 works_with: [codex, claude]
 requires: [google-drive, google-sheets, miro, project-registry-workspace]
@@ -20,7 +20,7 @@ status: active
 
 ## Purpose
 
-`mvf-project-registry` packages the MyVeloFit registry reconciliation workflow for rebuilding the canonical project registry across local files, Google Drive, Miro, and the team-facing Google Sheet.
+`mvf-project-registry` builds a review CSV and workbook from local project folders, Google Drive, and Miro. It compares the draft with the existing Google Sheet and updates that sheet in place after approval.
 
 ## When to use it
 
@@ -31,8 +31,12 @@ Good fits include:
 - Drive inventory refreshes
 - Miro registry board refreshes
 - canonical registry rebuilds
-- team-facing Google Sheet refreshes
+- reviewing name, link, scope, and source coverage changes before refreshing the team-facing Sheet
 - override and scope-rule updates
+
+## Review and publish
+
+The draft identifies refreshed sources, sources that relied on a prior snapshot, and unresolved findings. Validation distinguishes duplicate local project keys from multiple Miro boards for the same project. Confirm the live registry still matches the reviewed baseline before updating it. After approval, write to the existing tabs, preserve the share link and formatting, and verify the written rows.
 
 ## When not to use it
 
@@ -56,12 +60,12 @@ Do not use this skill for:
 
 ## Requirements
 
-This skill is portable as an installable package, but it is designed to run inside the `108 - Project Registry` workspace and expects the project repository's local config and scripts to exist there.
+The ZIP installs the skill instructions. Run the workflow from the authorized `108-Project-Registry` workspace or an isolated copy with its config, scripts, and inventory files.
 
 Operational dependencies include:
-- Google Drive or Google Sheets access
-- Miro access
-- a workbook build runtime for `.xlsx` generation
+- Google Drive and Miro access to refresh inventories
+- Google Sheets read access for comparison and write access for approved updates
+- Python 3 and Node.js with the workspace spreadsheet runtime for `.xlsx` generation
 
 ## Install
 
@@ -73,8 +77,9 @@ The packaged `.zip` is the preferred download for moving this skill into another
 
 - “Refresh the MyVeloFit product registry from local files, Drive, and Miro.”
 - “Rebuild the master registry and validate the current scope rules.”
-- “Update the team-facing registry sheet after reconciling the current overrides.”
+- “Compare the rebuilt registry with the live Sheet and show me the changes before updating it.”
 
 ## Changes
 
+- 2026-12-14 · 1.1.0 — Review scope, source coverage, and duplicate findings before updating the existing Google Sheet in place.
 - 2026-07-09 · 1.0.0 — Baseline published skill.

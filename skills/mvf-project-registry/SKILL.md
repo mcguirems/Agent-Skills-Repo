@@ -1,134 +1,37 @@
 ---
 name: mvf-project-registry
-description: Use when reconciling MyVeloFit project numbers and names across the local `100 - Projects` directory, Google Drive `100 - Projects`, and Miro boards, including applying established canonical overrides, filtering scope, rebuilding the master CSV, and refreshing the team-facing Google Sheet registry.
+description: Refresh the MyVeloFit project registry from local project folders, Google Drive, and Miro. Use to reconcile project numbers and names, build the review CSV and workbook, or update the existing master Google Sheet after review.
 ---
 
 # MVF Project Registry
 
-Use this skill for the MyVeloFit project registry workflow in the `108 - Project Registry` workspace.
+Run the scripts from the `108-Project-Registry` project root or an isolated copy of it. Read `config/project_registry_config.json` first. The config defines project scope, source exclusions, and canonical overrides.
 
-## Use This Skill When
+The installed skill contains workflow instructions. The authorized project workspace supplies the scripts, config, and inventory files. If the workspace is unavailable, ask the user to provide it before running the workflow.
 
-- The user wants to rescan the MyVeloFit local `100 - Projects` directory.
-- The user wants to refresh the Google Drive inventory for `Product / 100 - Projects`.
-- The user wants to refresh the Miro board inventory for project-numbered boards.
-- The user wants to rebuild the canonical registry CSV, workbook, or team-facing Google Sheet.
-- The user wants to apply or update project-number overrides, naming overrides, or scope rules.
+## Refresh and review
 
-## Do Not Use This Skill When
+1. Run `python3 scripts/scan_local_projects.py` to capture first-level items from the configured local project root. The raw scan retains items for audit.
+2. Use the Google Drive connector to verify the `Product` shared drive and list all direct children of its `100 - Projects` folder, following pagination. Inventory the project folders with their current names and stable folder URLs.
+3. Use the Miro connector to inventory relevant project-numbered boards. Use the board URL to reconcile title changes. Check previously linked boards that are absent from space listings before treating them as missing. Record any coverage gaps.
+4. Put Drive and Miro results in the inventory CSVs named in config, using the existing header. Record which sources were refreshed and which relied on a prior snapshot. An unavailable source is a coverage gap. Continue the draft with available evidence and disclose the gap for review.
+5. Run `python3 scripts/reconcile_project_registry.py`, then `python3 scripts/validate_registry.py`. Run `node scripts/build_registry_workbook.mjs` using the workspace spreadsheet runtime. Reconciliation, validation, and workbook generation are local operations.
+6. Compare the draft with the existing master and detail tabs using read-only Google Sheets access. Show the user the additions, removals, name and link changes, source coverage, and unresolved findings. If a live read is unavailable, label the baseline used for comparison. Obtain the user's approval of the draft before writing to the master.
 
-- The user only wants a one-off spreadsheet formatting change unrelated to the registry workflow.
-- The user wants to publish a skill to the skills repo. That is a separate workflow.
-- The user wants destructive renames, moves, or deletions in the source local directory, Drive, or Miro. This workflow is review-first unless explicitly expanded.
+The scope requires a valid project key and a number no higher than 799. The two local `001` folders, Quarterly Work Summaries and Weekly Standup Meeting Notes, are excluded by name. Asana is the source for standup notes. Key `128` is excluded across all sources. Keep permanent rules in config so the same filters apply to current exports and older inventory CSVs. Keep source names and URLs as observed in the inventory. The canonical overrides apply to the registry display fields.
 
-## Required Working Directory
+Review structural errors and repeated keys separately. A duplicate local key needs review. Several Miro boards can share a key as part of the same project. The reconciliation report lists repeated keys by source so the user can distinguish the cases. Report validators' actual results and make unresolved items visible at approval.
 
-Run this from:
+## Publish after approval
 
-`108 - Project Registry`
+Use the Google Sheets connector to confirm the existing native MyVeloFit Project Registry in `Product / 100 - Projects`. Check that the live data still matches the reviewed baseline. Update its registry and inventory tab ranges in place, retaining the spreadsheet identity, existing tabs, share link, and formatting. Set the last-updated date when publishing. Source names, locations, and files are outside this workflow's mutation scope.
 
-This skill assumes the repo contains:
+Keep `master_registry` to `Project_Number`, `Letter_Suffix`, `Project_Name`, and `google_url`. Retain the title, date, and share link above the headers. Center A and B, use widths of 120, 120, and 380 pixels for A–C, and fit D to its contents. Use `full_registry` for reconciliation details and the three inventory tabs for source records.
 
-- `config/project_registry_config.json`
-- `scripts/scan_local_projects.py`
-- `scripts/reconcile_project_registry.py`
-- `scripts/validate_registry.py`
-- `scripts/build_registry_workbook.mjs`
+Read back the written ranges, verify the live row count, project keys, approved exclusions, and links, and give the user the verified master and detail tab links. When verifying an offline run, stop after local validation and workbook generation.
 
-## Tooling And Connector Assumptions
-
-Document the live dependencies explicitly:
-
-- Google Drive connector:
-  - used for Drive folder inventory
-  - used for Google Sheets import, move, and formatting updates
-- Miro connector:
-  - used for board inventory
-- Workspace spreadsheet runtime:
-  - used to build the local `.xlsx` workbook artifact before importing to Google Sheets
-
-If a connector is unavailable, continue with local CSV generation and note the gap clearly instead of pretending the cross-system refresh succeeded.
-
-## Canonical Workflow
-
-1. Read `config/project_registry_config.json`.
-2. Respect active scope rules and row overrides in config.
-3. Refresh local inventory with `scripts/scan_local_projects.py` when the local source should be rescanned.
-4. Refresh Drive inventory only from the shared folder `Product / 100 - Projects`.
-5. Refresh Miro inventory only for project-numbered boards relevant to the registry.
-6. Rebuild the master registry with `scripts/reconcile_project_registry.py`.
-7. Run `scripts/validate_registry.py`.
-8. Rebuild the workbook with `scripts/build_registry_workbook.mjs`.
-9. If the user wants the team-facing Sheet refreshed:
-   - import the workbook as a native Google Sheet
-   - place it in `Product / 100 - Projects`
-   - keep `master_registry` team-facing and minimal
-   - keep `full_registry` for detailed automation data
-
-## Team-Facing Sheet Contract
-
-The visible `master_registry` tab should contain only:
-
-- `Project_Number`
-- `Letter_Suffix`
-- `Project_Name`
-- `google_url`
-
-Formatting expectations:
-
-- `Project_Number` and `Letter_Suffix` centered
-- column A width `120`
-- column B width `120`
-- column C width `380`
-- column D auto-fit
-
-Top rows should contain:
-
-- title
-- date last updated
-- share link
-
-## Current Scope Rules
-
-Default scope currently used in this project:
-
-- location: `100 - Projects`
-- require `project_key`
-- exclude project numbers greater than `799`
-
-Do not silently widen scope. If the user changes the rules, update config first.
-
-## Current Decision Rules
-
-Read the current config before acting. As of this workflow, examples include:
-
-- `150` canonicalized as the top-level platform UX/UI project
-- `150B` retained as a Miro-specific suffix board
-- `154` canonicalized to Canyon Fit System - B2B Development
-- `158` canonicalized to B2B Fit Reports
-- `162` canonicalized to Morphology
-
-Treat config as the source of truth, not this summary.
-
-## Output Expectations
-
-Local outputs:
+## Local outputs
 
 - `output/registry/project_registry_master.csv`
 - `output/registry/project_registry_master_workbook.xlsx`
 - `output/reports/project_registry_error_report.md`
-
-When reporting status back to the user:
-
-- give the live Google Sheet link if refreshed
-- state whether Drive and Miro were actually refreshed
-- call out remaining true duplicate-key conflicts separately from formatting-only issues
-
-## Validation Standard
-
-At minimum:
-
-- confirm no blank `project_key` rows remain in the master CSV when scope requires keys
-- confirm no rows above scope remain in the master CSV
-- run `scripts/validate_registry.py`
-- if the Google Sheet was refreshed, verify the visible header rows and first data rows

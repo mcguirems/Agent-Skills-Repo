@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-14",
   "site": "https://juarez-agent-skills-repo-mike-mcguire.flowershow.me",
   "repository": "https://github.com/mcguirems/Agent-Skills-Repo",
   "skills": [
@@ -120,9 +120,9 @@
     {
       "name": "mvf-project-registry",
       "title": "MVF Project Registry",
-      "description": "Reconcile MyVeloFit project records across local files, Google Drive, Miro, and the team Google Sheet.",
-      "version": "1.0.0",
-      "updated": "2026-07-09",
+      "description": "Reconcile MyVeloFit project records from local folders, Google Drive, and Miro, then update the existing Google Sheet after review.",
+      "version": "1.1.0",
+      "updated": "2026-12-14",
       "audience": "myvelofit",
       "works_with": [
         "codex",

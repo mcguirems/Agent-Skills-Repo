@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`mvf-project-registry` packages the MyVeloFit project registry reconciliation workflow for rebuilding the canonical registry across local files, Google Drive, Miro, and the team-facing Google Sheet.
+`mvf-project-registry` reconciles local project folders, Google Drive inventories, and Miro boards into a review CSV and workbook. After the user approves the draft, the skill updates the existing team-facing Google Sheet in place and verifies the result.
 
 ## When To Use
 
@@ -29,16 +29,17 @@ Do not use this skill for one-off spreadsheet cleanup, unrelated reporting work,
 
 ## Required Environment
 
-This skill is meant to be run from the `108 - Project Registry` workspace where the referenced config and scripts already exist.
+Run the workflow from the authorized `108-Project-Registry` workspace or an isolated copy. The workspace supplies the config, scripts, and inventory files.
 
 Operational dependencies are documented in `SKILL.md` and `references/publishing-notes.md`, including:
 - Google Drive connector
+- Google Sheets connector with read access for comparison and write access for an approved update
 - Miro connector
 - spreadsheet workbook build runtime
 
 ## Transportability
 
-This package is self-contained for skill installation, but it orchestrates a workflow that depends on the target `108 - Project Registry` project repository and its local scripts.
+See the [installation guide](Install-this-skill.md) for setup and runtime requirements.
 
 Use the packaged `mvf-project-registry.zip` artifact when you want a single-file handoff that preserves the expected folder structure.
 

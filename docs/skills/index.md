@@ -21,7 +21,7 @@ Browse installable skills, source files, and setup instructions. Each skill page
 - [Asana New Bug Logger](asana-new-bug-logger.md) — Turn MyVeloFit Slack bug reports into standardized, untriaged Asana tasks.
 - [Asana Small Task Writer](asana-small-task-writer.md) — Turn a scoped product or UX change into one implementation-ready Asana task.
 - [Blazer Query Generator](blazer-query-generator.md) — Draft MyVeloFit Blazer PostgreSQL queries using authorized, current schema context.
-- [MVF Project Registry](mvf-project-registry.md) — Reconcile MyVeloFit project records across local files, Google Drive, Miro, and the team Google Sheet.
+- [MVF Project Registry](mvf-project-registry.md) — Reconcile MyVeloFit project records from local folders, Google Drive, and Miro, then update the existing Google Sheet after review.
 - [MVF SVG Icon Converter](svg-icon-converter.md) — Normalize an SVG and export its default and eight MyVeloFit brand-color variants.
 - [MyVeloFit Project Brief Creator](mvf-project-brief-creator.md) — Turn rough MyVeloFit project inputs into a seven-section project brief.
 - [MyVeloFit Working Backwards Brief](mvf-working-backwards-brief.md) — Convert a MyVeloFit project brief into a press release, customer FAQ, and internal FAQ.

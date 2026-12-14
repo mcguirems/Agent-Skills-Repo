@@ -1,20 +1,18 @@
 # Install MVF Project Registry
 
-`mvf-project-registry` is a portable file-based skill for running the MyVeloFit registry reconciliation workflow from the `108 - Project Registry` workspace.
+`mvf-project-registry` installs the workflow instructions for the MyVeloFit Project Registry. Run the workflow from the authorized `108-Project-Registry` workspace or an isolated copy.
 
 ## What To Install
 
 Install the full `mvf-project-registry/` folder, or unzip `mvf-project-registry.zip` and install the extracted `mvf-project-registry/` folder.
 
 Preserve the folder name exactly and keep these contents together:
+
 - `SKILL.md`
 - `README.md`
 - `Install-this-skill.md`
 - `references/publishing-notes.md`
-- `SKILL.md`
-- `README.md`
-- `Install-this-skill.md`
-- `references/publishing-notes.md`
+
 `SKILL.md` must remain at the root of the installed folder.
 
 ## Generic Install Steps
@@ -31,19 +29,12 @@ If an older version already exists, replace it only after confirming that you wa
 
 ### Codex
 
-- `~/.codex/skills/mvf-project-registry/`
-
-```bash
-mkdir -p ~/.codex/skills && cp -R ./mvf-project-registry ~/.codex/skills/mvf-project-registry
-```
+- Personal skills can go in `~/.agents/skills/mvf-project-registry/`.
+- Project skills can go in `.agents/skills/mvf-project-registry/`.
 
 ### Claude-compatible local environments
 
-- `/mnt/skills/user/mvf-project-registry/`
-
-```bash
-mkdir -p /mnt/skills/user && cp -R ./mvf-project-registry /mnt/skills/user/mvf-project-registry
-```
+Use the configured skills directory in a local file-based client. In a Claude client that accepts custom skill archives, upload `mvf-project-registry.zip` and confirm the client can use the required workspace and connectors.
 
 ### Other file-based agents
 
@@ -52,11 +43,10 @@ Install the folder into that agent's equivalent shared skills directory, preserv
 ## Required Runtime Context
 
 After install, this skill still expects:
-- the `108 - Project Registry` workspace
-- the local config and scripts referenced in `SKILL.md`
-- Google Drive access for Drive and Sheets refreshes
-- Miro access for board inventory refreshes
-- a workbook build runtime for `.xlsx` generation
+- The authorized workspace, with its config, inventory files, and the scripts listed in `SKILL.md`
+- Python 3 and Node.js with the workspace spreadsheet runtime for the local review artifacts
+- Google Drive and Miro access to refresh source inventories
+- Google Sheets read access to compare the draft and write access to update the existing registry after approval
 
 ## After Install
 
